@@ -1,0 +1,62 @@
+# ===== Python environments =====
+.venv/
+venv/
+env/
+myvenv/
+*venv*/
+.conda/
+conda-env/
+__pypackages__/
+
+# ===== Environment variables & secrets =====
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ===== Python cache & build =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# ===== Jupyter =====
+.ipynb_checkpoints/
+anaconda_projects/
+
+# ===== Data files =====
+data/
+*.csv
+*.parquet
+*.csv.gz
+*.json.gz
+*.zip
+
+# ===== IDE / OS =====
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# ===== Models & artifacts =====
+*.bin
+*.pkl
+*.h5
+*.keras
+*.tflite
+*.onnx
+models/
+
+# ===== Deep learning datasets =====
+*.jpg
+*.jpeg
+*.png
+!images/**

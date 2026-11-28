@@ -1,0 +1,24 @@
+# Machine Learning Zoomcamp
+# Core
+numpy
+pandas
+matplotlib
+seaborn
+jupyter
+
+# Classical ML
+scikit-learn
+xgboost
+
+# Deployment
+flask
+fastapi
+uvicorn
+gunicorn
+waitress  # Windows alternative to gunicorn
+requests
+
+# Deep learning (install when you reach module 8; check Python version support)
+# tensorflow
+# torch
+# torchvision
